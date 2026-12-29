@@ -8,7 +8,8 @@ import net.minecraft.world.level.block.*;
 
 public class BrazoVivo implements ClientModInitializer {
     /** Duración del gesto en milisegundos. */
-    private static final float DURACION = 450f;
+    private static final float DURACION = 
+    800f;
     private static long inicio = -1;
 
     @Override
@@ -37,6 +38,7 @@ public class BrazoVivo implements ClientModInitializer {
             inicio = -1;
             return 0f;
         }
-        return (float) Math.sin(Math.PI * t);
+        
+        return Math.min(1f, (float) Math.sin(Math.PI * t) * 1.6f);
     }
 }
