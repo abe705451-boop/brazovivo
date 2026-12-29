@@ -1,0 +1,7 @@
+{
+  "required": false,
+  "package": "com.example.brazovivo.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["PrimeraPersonaMixin"],
+  "injectors": { "defaultRequire": 0 }
+}

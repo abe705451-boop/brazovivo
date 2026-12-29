@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "brazovivo",
+  "version": "1.0.0",
+  "name": "Brazo Vivo",
+  "description": "El personaje estira el brazo al usar puertas, palancas, botones y cofres.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.brazovivo.BrazoVivo"] },
+  "mixins": ["brazovivo.mixins.json", "brazovivo.primera.mixins.json"],
+  "depends": { "fabricloader": ">=0.20.1", "minecraft": "~26.4", "java": ">=25", "fabric-api": "*" }
+}
